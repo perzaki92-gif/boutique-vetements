@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>طلب منتج</title>
+</head>
+
+<body>
+
+    <h1>طلب منتج</h1>
+    <nav>
+        <ul>
+            <li><a href="index.html">الرئيسية</a></li>
+            <li><a href="about.html">من نحن</a></li>
+            <li><a href="commande.html">اطلب منتجك</a></li>
+        </ul>
+    </nav>
+    <form action="">
+        <p>
+            <label for="name">الأْسم</label>
+            <input type="text" id="name" name="name">
+        </p>
+
+        <p>
+            <label for="tel">الهاتف</label>
+            <input type="tel" id="tel" name="tel">
+        </p>
+
+        <p>
+            <label for="produit">المنتج</label>
+            <select name="produit" id="produit">
+                <option value="robe">فستان سهرة</option>
+                <option value="jellaba">جلابة منزلية</option>
+                <option value="blouza">بلوزة صيفية</option>
+            </select>
+        </p>
+
+        <p>
+            <label for="notes">الملاحظات</label>
+            <textarea name="notes" id="notes"></textarea>
+        </p>
+
+        <button type="submit">إرسال</button>
+    </form>
+</body>
+
+</html>
